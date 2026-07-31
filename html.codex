@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry!</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#dbeafe,#f8fafc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    max-width:650px;
+    width:100%;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    text-align:center;
+}
+
+h1{
+    color:#2563eb;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+p{
+    color:#444;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:18px;
+}
+
+button{
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+#message{
+    margin-top:25px;
+    color:#16a34a;
+    font-size:20px;
+    font-weight:bold;
+    display:none;
+}
+
+.footer{
+    margin-top:30px;
+    color:#888;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>I'm Sorry</h1>
+
+<p>
+Hi! I just wanted to apologize for accidentally pulling your hair earlier.
+It genuinely wasn't intentional.
+</p>
+
+<p>
+I realized afterwards that it might have been uncomfortable or annoying,
+and I feel bad about it.
+</p>
+
+<p>
+Please don't think I did it on purpose.
+I hope you can forgive this small mistake.
+</p>
+
+<button onclick="showMessage()">
+Click Here
+</button>
+
+<div id="message">
+😊 Thank you for reading. Have a wonderful day!
+</div>
+
+<div class="footer">
+— From your classmate
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
